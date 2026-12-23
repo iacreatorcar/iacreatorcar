@@ -18,6 +18,7 @@
 ## 👋 Who I Am
 
 **Digital Transformation & Technical Solutions | SaaS · Cloud · Full-Stack · AI & Automation**
+**Also known as DJ Fly 🎧** — builder of [DropDeck](https://iacreatorcar.github.io/dj-live/), an open-source browser-based DJ console.
 
 20+ years of international experience across cruise, hospitality and technology. I design and build tailored digital solutions that connect business requirements with cloud architecture, secure data, automation and real-world operations
 
@@ -64,6 +65,9 @@
 <a href="https://symphony-spa.cdalise.com">
   <img src="https://img.shields.io/badge/Symphony_Spa-00b4d8?style=for-the-badge&logo=spa&logoColor=white" />
 </a>
+<a href="https://iacreatorcar.github.io/dj-live/">
+  <img src="https://img.shields.io/badge/🎧_DropDeck-ff7a2f?style=for-the-badge&logoColor=white" />
+</a>
   
   <br/><br/>
   
@@ -99,6 +103,7 @@ From January 2026 to today, I created a **complete ecosystem**:
 | 🏨 **Hospitality Systems** | HotelFlow Manager, Oishii (restaurant), Symphony Spa |
 | 🎮 **Interactive Entertainment** | Cruise Games Arena (5-language quiz system), Antigravity |
 | 🤖 **AI Integration** | Build Agent (AI logic for 3 platforms) |
+| 🎧 **Music & Creative** | DropDeck — open source browser-based dual-deck DJ console (built as **DJ Fly**) |
 
 ---
 
@@ -113,6 +118,7 @@ From January 2026 to today, I created a **complete ecosystem**:
 | **ShowTime ERP** | [showtimerp.cdalise.com](https://showtimerp.cdalise.com) | Theater management system (ERP) |
 | **Smart Node Monitor** | [smart-node-monitor.cdalise.com](https://smart-node-monitor.cdalise.com) | Real-time node monitoring dashboard |
 | **Voyara** | [voyara.cdalise.com](https://voyara.cdalise.com) | Book Egypt Tours — Simple, Transparent, Trusted |
+| **DropDeck** 🎧 | [iacreatorcar.github.io/dj-live](https://iacreatorcar.github.io/dj-live/) | Open source dual-deck DJ console in the browser (Web Audio + MIDI + webcam gestures) |
 
 
 ---
